@@ -73,16 +73,31 @@ const { eventos } = Astro.props;
           </div>
         </>
       ) : (
-        <div class="py-32 text-center">
-          <p class="font-display italic text-2xl opacity-40">
-            Silêncio criativo por enquanto.<br />
-            Em breve, novos mundos se abrem.
-          </p>
+        <div class="rounded-2xl border border-cream/15 bg-cream/[0.04] px-6 py-10 md:px-12 md:py-14 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+          <div class="max-w-xl">
+            <p class="font-display font-bold text-[10px] uppercase tracking-[0.35em] text-orange mb-3">
+              Programação em preparo
+            </p>
+            <h3 class="font-display font-black italic text-2xl md:text-3xl leading-tight text-cream mb-3">
+              Em breve, novos encontros por aqui.
+            </h3>
+            <p class="text-sm md:text-base text-cream/75 leading-relaxed">
+              Acompanhe o Instagram do Estúdio Entre para saber em primeira mão quando a próxima
+              programação abrir.
+            </p>
+          </div>
           <a
-            href="/agenda"
-            class="mt-8 inline-flex rounded-full border border-cream/30 px-6 py-3 text-[10px] font-bold uppercase tracking-[0.2em] text-cream/70 transition-colors hover:text-cream"
+            href="https://instagram.com/entrenoestudio"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group inline-flex items-center justify-center gap-3 rounded-full bg-cream px-8 py-4 text-[10px] font-bold uppercase tracking-[0.25em] text-forest transition-all duration-500 hover:bg-orange hover:text-cream shrink-0 self-start md:self-center"
           >
-            Abrir agenda
+            <img
+              src="/icons/instagram.svg"
+              class="h-4 w-4 transition-all duration-500 group-hover:invert"
+              alt=""
+            />
+            Seguir @entrenoestudio
           </a>
         </div>
       )
